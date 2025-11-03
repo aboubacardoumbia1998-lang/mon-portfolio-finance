@@ -1,0 +1,5 @@
+env_finance/
+__pycache__/
+*.pyc
+.DS_Store
+*.png
